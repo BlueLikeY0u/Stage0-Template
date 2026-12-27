@@ -38,7 +38,8 @@ void main() {
     // 360. Then, print the variable to observe type narrowing behavior
     // (it prints 360.0 with a decimal part, instead of just 360, since the
     // variable uses a data type with decimal parts).
-    double degrees = 360;
+    double degrees = 361;
     System.out.println(degrees);
+
 
 }
