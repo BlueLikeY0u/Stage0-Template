@@ -84,7 +84,7 @@ void main() {
     // you should now see "p1 equals p2!".
     // HINT: You might find it convenient to assign the result of the equality
     // check to a variable first, such as `pointsEqual`, then check the boolean
-    // value of that in conditional statements.
+    // value of that in conditional statements
     if (pointOne.getX() == pointTwo.getX() && pointOne.getY() == pointTwo.getY()){
         System.out.println("p1 equals p2!");
     } else {
